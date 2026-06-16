@@ -1,0 +1,11 @@
+C:\Users\CRISTIAN.GONZALEZ-R\Documents\ticket-system\backend\src\main\java\com\clinic\ticket\TicketApplication.java
+C:\Users\CRISTIAN.GONZALEZ-R\Documents\ticket-system\backend\src\main\java\com\clinic\ticket\dto\TicketRequestDTO.java
+C:\Users\CRISTIAN.GONZALEZ-R\Documents\ticket-system\backend\src\main\java\com\clinic\ticket\controller\TicketController.java
+C:\Users\CRISTIAN.GONZALEZ-R\Documents\ticket-system\backend\src\main\java\com\clinic\ticket\controller\EventController.java
+C:\Users\CRISTIAN.GONZALEZ-R\Documents\ticket-system\backend\src\main\java\com\clinic\ticket\dto\EventDTO.java
+C:\Users\CRISTIAN.GONZALEZ-R\Documents\ticket-system\backend\src\main\java\com\clinic\ticket\dto\TicketResponseDTO.java
+C:\Users\CRISTIAN.GONZALEZ-R\Documents\ticket-system\backend\src\main\java\com\clinic\ticket\model\Ticket.java
+C:\Users\CRISTIAN.GONZALEZ-R\Documents\ticket-system\backend\src\main\java\com\clinic\ticket\service\EventService.java
+C:\Users\CRISTIAN.GONZALEZ-R\Documents\ticket-system\backend\src\main\java\com\clinic\ticket\service\TicketService.java
+C:\Users\CRISTIAN.GONZALEZ-R\Documents\ticket-system\backend\src\main\java\com\clinic\ticket\config\WebConfig.java
+C:\Users\CRISTIAN.GONZALEZ-R\Documents\ticket-system\backend\src\main\java\com\clinic\ticket\model\TicketStatus.java

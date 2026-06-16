@@ -1,0 +1,11 @@
+com\clinic\ticket\model\Ticket.class
+com\clinic\ticket\dto\EventDTO.class
+com\clinic\ticket\dto\TicketRequestDTO.class
+com\clinic\ticket\model\TicketStatus.class
+com\clinic\ticket\service\TicketService.class
+com\clinic\ticket\TicketApplication.class
+com\clinic\ticket\service\EventService.class
+com\clinic\ticket\dto\TicketResponseDTO.class
+com\clinic\ticket\controller\EventController.class
+com\clinic\ticket\controller\TicketController.class
+com\clinic\ticket\config\WebConfig.class
