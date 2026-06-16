@@ -22,27 +22,42 @@ En este caso como vemos en el diagrama se opto por usar un apigateway para envio
 ### Uso
 
 git clone <repo-url>
+
 cd ticket-system
+
 cd backend
+
 mvn clean install
+
 mvn spring-boot:run
+
 Servidor: http://localhost:8080
 
 cd frontend
+
 npm install
+
 npm run dev
+
 Aplicación: http://localhost:5173
 
 
 cd concurrent-client
+
 mvn clean compile
+
 mvn exec:java "-Dexec.mainClass=com.clinic.client.ConcurrentTicketClient"
 
 ### Endpoints API
+
 Método	Endpoint	Descripción
+
 POST	/api/tickets	Crear turno
+
 GET	/api/tickets	Listar turnos
+
 POST	/api/tickets/next	Llamar siguiente
+
 GET	/api/events	Conectar 
 
 Paciente: Selecciona servicio y toma un turno
